@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ai.zencoder.plugin.chat.index">
+    <option name="activeChatId" value="c19b4bb6-a376-4717-b234-8be37aacd746" />
+    <option name="chatMetadata" value="{&quot;c19b4bb6-a376-4717-b234-8be37aacd746&quot;:{&quot;id&quot;:&quot;c19b4bb6-a376-4717-b234-8be37aacd746&quot;,&quot;title&quot;:&quot;/fix \&quot;cal1\&quot; Cannot find bean with qualifier 'cal1'&quot;,&quot;createdAt&quot;:1759520675005,&quot;updatedAt&quot;:1759520700356,&quot;isAgent&quot;:true,&quot;messageCount&quot;:2,&quot;lastMessagePreview&quot;:&quot;Could not establish websocket connection. Please try again later.&quot;}}" />
+  </component>
+</project>

@@ -1,0 +1,105 @@
+{
+    "checksum": "b7d495c5964b503d3a060f5e728b8370af235bf25ea74564aeebb6da9fccf28c",
+    "data": {
+    "id": "c19b4bb6-a376-4717-b234-8be37aacd746",
+    "createdAt": 1759520675005,
+    "updatedAt": 1759520700356,
+    "title": "/fix \"cal1\" Cannot find bean with qualifier 'cal1'",
+    "messages": [
+        {
+            "id": "e5d2fd0d-6ca1-48f1-9a75-46d6c31e67fb",
+            "role": "user",
+            "content": [
+                {
+                    "type": "command",
+                    "commandName": "fix"
+                },
+                {
+                    "type": "codeSnippet",
+                    "text": "\"cal1\"",
+                    "language": "java"
+                },
+                {
+                    "type": "text",
+                    "text": "Cannot find bean with qualifier 'cal1'"
+                }
+            ],
+            "context": {
+                "currentFile": {
+                    "path": "C:\\Users\\ProBook\\Downloads\\Injectiondependanceskenza.kharraz\\src\\main\\java\\metier\\Gestion.java",
+                    "fsPath": "C:/Users/ProBook/Downloads/Injectiondependanceskenza.kharraz/src/main/java/metier/Gestion.java",
+                    "content": "package metier;\n\nimport dao.ICalcul;\nimport org.springframework.beans.factory.annotation.Autowired;\nimport org.springframework.beans.factory.annotation.Qualifier;\nimport org.springframework.stereotype.Component;\n\n@Component\npublic class Gestion implements IGestion{\n    @Autowired\n    @Qualifier(\"cal1\")\n    private ICalcul calcul;\n    @Override\n    public double calcul() {\n        return calcul.getValue()*10;\n    }\n    public void setCalcul(ICalcul calcul) {\n        this.calcul = calcul;\n    }\n}\n",
+                    "language": "java"
+                },
+                "codebaseEnabled": true
+            },
+            "createdAt": 1759520675051,
+            "isInternal": false,
+            "rawContent": {
+                "type": "doc",
+                "content": [
+                    {
+                        "type": "paragraph",
+                        "content": [
+                            {
+                                "type": "command",
+                                "attrs": {
+                                    "label": "fix"
+                                },
+                                "content": [
+                                    {
+                                        "type": "text",
+                                        "text": "fix: "
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "codeBlock",
+                                "attrs": {
+                                    "language": "java"
+                                },
+                                "content": [
+                                    {
+                                        "type": "text",
+                                        "text": "\"cal1\""
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "text",
+                                "text": "Cannot find bean with qualifier 'cal1'"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "autoAppliedRules": []
+        },
+        {
+            "id": "966c2a91-7368-4d50-86b1-17e6d5ac2fb9",
+            "role": "system",
+            "content": [
+                {
+                    "type": "errorText",
+                    "text": "Could not establish websocket connection. Please try again later.",
+                    "actions": [
+                        {
+                            "type": "externalAction",
+                            "title": "Regenerate",
+                            "action": "regenerateLastAnswer"
+                        }
+                    ]
+                }
+            ],
+            "createdAt": 1759520700355,
+            "isInternal": false
+        }
+    ],
+    "isAgent": true,
+    "isCustomAgent": false,
+    "isUnitTestsAgent": false,
+    "isE2EAgent": false,
+    "isQnaAgent": false,
+    "isRepoInfoAgent": false
+}
+}
